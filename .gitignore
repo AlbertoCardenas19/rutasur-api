@@ -7,3 +7,8 @@ __pycache__/
 *.py[cod]
 *.log
 db.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.postman_environment.json

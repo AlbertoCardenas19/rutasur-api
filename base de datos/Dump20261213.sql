@@ -126,7 +126,7 @@ CREATE TABLE `auth_user` (
 
 LOCK TABLES `auth_user` WRITE;
 /*!40000 ALTER TABLE `auth_user` DISABLE KEYS */;
-INSERT INTO `auth_user` VALUES (1,'pbkdf2_sha256$1000000$770fRa2PsQkV6hBOJZccPa$UIRSV9DukrfqEnTr0QnmyygAvZv2eyrRIQfn4yaCJWg=',NULL,0,'administrador','','','',0,1,'2026-12-11 21:25:53.432871'),(2,'pbkdf2_sha256$1000000$NbWmoQYaWa67hJGsVrXvhn$E102GTnmoX3yHTg9pHrXhw9zyZ+G0nRHef5/WyTJTrc=',NULL,0,'tecnico','','','',0,1,'2026-12-11 21:26:11.449337');
+INSERT INTO `auth_user` VALUES (1,'!restaurar_clave_89',NULL,0,'administrador','','','',0,1,'2026-12-11 21:25:53.432871'),(2,'!restaurar_clave_89',NULL,0,'tecnico','','','',0,1,'2026-12-11 21:26:11.449337');
 /*!40000 ALTER TABLE `auth_user` ENABLE KEYS */;
 UNLOCK TABLES;
 

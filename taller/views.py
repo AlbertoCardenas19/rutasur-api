@@ -49,7 +49,7 @@ def detalle(request, queryset, serializer_class, pk):
             registro.delete()
     except ProtectedError:
         return Response(
-            {'detail': 'No se puede eliminar: existen órdenes relacionadas.'},
+            {'detail': 'No se puede eliminar el registro porque tiene órdenes de trabajo vinculadas.'},
             status=status.HTTP_400_BAD_REQUEST,
         )
 
