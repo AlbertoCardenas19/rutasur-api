@@ -41,13 +41,13 @@ mysql -h 127.0.0.1 -u rutasur_app -p rutasur < "base de datos/Dump20261213.sql"
 python manage.py migrate --check
 ```
 
-Si faltan migraciones, revisa `python manage.py showmigrations` y la versión del respaldo antes de aplicar cambios. El respaldo contiene datos de contacto y hashes de contraseñas. Limita su distribución a personas autorizadas y cambia las credenciales expuestas antes de usar las cuentas.
+Si faltan migraciones, revisa `python manage.py showmigrations` y la versión del respaldo antes de aplicar cambios. El respaldo contiene datos de contacto. Las dos cuentas conservan sus usuarios y grupos, pero sus contraseñas quedaron inutilizables. Después de restaurar, establece nuevas contraseñas privadas con `python manage.py changepassword <usuario>` para cada cuenta que quieras utilizar. Puedes consultar los nombres sin mostrar hashes con `python manage.py shell -c "from django.contrib.auth.models import User; print(list(User.objects.values_list('username', flat=True)))"`. Limita la distribución del respaldo a personas autorizadas.
 
 **B. Crear solo la estructura.** En otra base nueva y vacía, sin importar el SQL, ejecuta `python manage.py migrate`. Esta vía no carga datos. Para ejecutar toda la colección crea al menos una categoría inactiva con una cuenta administradora o usa la opción A en una copia desechable.
 
 ### Cuentas y permisos
 
-Si faltan cuentas utilizables, ejecuta `python manage.py shell` en la base de desarrollo. Elige nombres nuevos. El ejemplo solicita las contraseñas sin mostrarlas y no modifica cuentas existentes.
+Si prefieres crear cuentas adicionales, ejecuta `python manage.py shell` en la base de desarrollo. Elige nombres nuevos. El ejemplo solicita las contraseñas sin mostrarlas y no modifica cuentas existentes.
 
 ```python
 from getpass import getpass
@@ -137,3 +137,7 @@ Las órdenes protegen sus vehículos y categorías contra eliminación. Eliminar
 2. Comprueba `base_url` (por defecto `http://127.0.0.1:8000`). Define en un entorno privado `username_admin`, `password_admin`, `username_tecnico` y `password_tecnico`. Marca las contraseñas como sensibles y conserva sus valores solo en local.
 3. Ejecuta las carpetas en orden con Collection Runner. Los scripts guardan tokens e identificadores, buscan una categoría inactiva y comprueban los códigos. Si falla la creación de registros, detén la ejecución y revisa los ID antes de eliminar.
 4. Al terminar, limpia los tokens y los identificadores antes de exportar. No compartas el entorno privado.
+
+## Credenciales de una instalación existente
+
+Cambiar el repositorio no modifica las contraseñas del MySQL ni de los usuarios Django de tu computador. Cambia las contraseñas de las cuentas Django con `python manage.py changepassword <usuario>`. Cambia también la contraseña de la cuenta MySQL local y actualiza `DB_PASSWORD` en tu `.env` privado. Reemplaza `DJANGO_SECRET_KEY` en ese `.env` si compartiste su valor. La colección anterior contenía contraseñas en Git: las versiones previas continúan en el historial. No reutilices esas contraseñas.

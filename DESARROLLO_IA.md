@@ -23,7 +23,7 @@ Codex revisó modelos, serializadores, permisos, vistas, configuración, histori
 
 Las claves de Django y de la base ya se leían del entorno en ambos commits revisados. Se desactivó la depuración por defecto para reducir la exposición de trazas y se limitaron los hosts a direcciones locales. Se añadieron exclusiones para informes, cachés y entornos de Postman. Se incluyó el soporte RSA de PyMySQL para la autenticación de MySQL 8.
 
-**Es necesario rotar las contraseñas que figuraban en la colección versionada y cualquier reutilización de ellas.** Se sustituyeron por variables y se verificó que los campos exportados de tokens estén vacíos. Las versiones anteriores siguen en Git. No se reescribió el historial. El respaldo conserva los usuarios, hashes y datos de contacto originales. Antes de compartirlo, revisar la autorización para distribuir esos datos y limitar el acceso. No se borraron usuarios ni se modificó el archivo SQL.
+**Es necesario rotar las contraseñas que figuraban en la colección versionada y cualquier reutilización de ellas.** Se sustituyeron por variables y se verificó que los campos exportados de tokens estén vacíos. Las versiones anteriores siguen en Git. No se reescribió el historial. El respaldo conserva los usuarios, grupos y datos de contacto. Los dos hashes originales se reemplazaron por contraseñas inutilizables en la versión actual del respaldo. Los hashes anteriores permanecen en el historial Git. Antes de compartirlo, revisar la autorización para distribuir esos datos y limitar el acceso. No se borraron usuarios ni se modificó el archivo SQL.
 
 ## Resultado de la rama revisada
 
