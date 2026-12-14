@@ -40,7 +40,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"username\": \"administrador\",\n    \"password\": \"Albert_19\"\n}",
+              "raw": "{\n    \"username\": \"{{username_admin}}\",\n    \"password\": \"{{password_admin}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -89,7 +89,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "\n    \"refresh\": \"{{refresh_admin}}\"\n}",
+              "raw": "{\n    \"refresh\": \"{{refresh_admin}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -136,7 +136,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"username\": \"tecnico\",\n    \"password\": \"Albert_19\"\n}",
+              "raw": "{\n    \"username\": \"{{username_tecnico}}\",\n    \"password\": \"{{password_tecnico}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -153,6 +153,9 @@
                 "token",
                 ""
               ]
+            },
+            "auth": {
+              "type": "noauth"
             }
           },
           "response": []
@@ -180,100 +183,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              {
-                "name": "cache-control",
-                "sortOrder": 2,
-                "infoTitle": "We recommend using this header",
-                "info": "Postman added \"Cache-Control: no-cache\" as a precautionary measure to prevent the server from returning stale response when one makes repeated requests.\n\nYou can remove this header in the app settings or enter a new one with a different value.",
-                "allowedToToggle": false,
-                "disableEdit": true,
-                "previewSettingsLink": "Go to settings",
-                "key": "Cache-Control",
-                "value": "no-cache",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "postman-token",
-                "sortOrder": 3,
-                "infoTitle": "We recommend using this header",
-                "info": "The Postman-Token header appends a random UUID to every outgoing request. Postman adds this header for API developers to better debug requests sent and to ensure separate requests appear distinct to the receiving server.\n\nYou can remove this header in the app settings.",
-                "allowedToToggle": false,
-                "disableEdit": true,
-                "previewSettingsLink": "Go to settings",
-                "key": "Postman-Token",
-                "value": "<calculated when request is sent>",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "host",
-                "sortOrder": 6,
-                "infoTitle": "We recommend using this header",
-                "info": "The Host header is added to identify the domain name for which a request is being sent to the server. This header is implicitly sent by every HTTP client.\n\nYou can remove the header or enter a new one with a different value. It is most likely that without this header, your request will return an HTTP 400 error.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Host",
-                "value": "<calculated when request is sent>",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "user-agent",
-                "sortOrder": 7,
-                "infoTitle": "We recommend using this header",
-                "info": "The User-Agent header is added to help the server identify Postman as the HTTP requesting application or client.\n\nIt is recommended that this header be sent, but you can remove the header or enter a new one with a different value.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "User-Agent",
-                "value": "PostmanRuntime/7.56.3",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "accept",
-                "sortOrder": 8,
-                "infoTitle": "We recommend using this header",
-                "info": "The \"Accept: */*\" header is added to tell the server that Postman can understand and process all forms of response content types.\n\nIt is recommended that this header be sent, but you can remove the header or enter a new one with a different value.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Accept",
-                "value": "*/*",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "accept-encoding",
-                "sortOrder": 9,
-                "infoTitle": "We recommend using this header",
-                "info": "The Accept-Encoding header is added to indicate to the server that Postman HTTP client supports a defined list of content-encoding or compression algorithms as response.\n\nYou can remove the header or enter a new one with a different value. Doing that may not accurately render the response within the app.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Accept-Encoding",
-                "value": "gzip, deflate, br",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "connection",
-                "sortOrder": 10,
-                "infoTitle": "We recommend using this header",
-                "info": "Postman added the Connection header to indicate the server to keep the underlying network connection open once the current response is received. This allows Postman to reuse the same connection for faster response times in subsequent requests to the same server.\n\nYou can remove this header or enter a new one with a different value, such as `Connection: Close` to control this behaviour.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Connection",
-                "value": "keep-alive",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "key": "Accept",
-                "value": "application/json; indent=4",
-                "type": "text",
-                "id": 0
-              }
-            ],
+            "header": [],
             "url": {
               "raw": "{{base_url}}/api/clientes/",
               "host": [
@@ -306,100 +216,7 @@
           ],
           "request": {
             "method": "GET",
-            "header": [
-              {
-                "name": "cache-control",
-                "sortOrder": 2,
-                "infoTitle": "We recommend using this header",
-                "info": "Postman added \"Cache-Control: no-cache\" as a precautionary measure to prevent the server from returning stale response when one makes repeated requests.\n\nYou can remove this header in the app settings or enter a new one with a different value.",
-                "allowedToToggle": false,
-                "disableEdit": true,
-                "previewSettingsLink": "Go to settings",
-                "key": "Cache-Control",
-                "value": "no-cache",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "postman-token",
-                "sortOrder": 3,
-                "infoTitle": "We recommend using this header",
-                "info": "The Postman-Token header appends a random UUID to every outgoing request. Postman adds this header for API developers to better debug requests sent and to ensure separate requests appear distinct to the receiving server.\n\nYou can remove this header in the app settings.",
-                "allowedToToggle": false,
-                "disableEdit": true,
-                "previewSettingsLink": "Go to settings",
-                "key": "Postman-Token",
-                "value": "<calculated when request is sent>",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "host",
-                "sortOrder": 6,
-                "infoTitle": "We recommend using this header",
-                "info": "The Host header is added to identify the domain name for which a request is being sent to the server. This header is implicitly sent by every HTTP client.\n\nYou can remove the header or enter a new one with a different value. It is most likely that without this header, your request will return an HTTP 400 error.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Host",
-                "value": "<calculated when request is sent>",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "user-agent",
-                "sortOrder": 7,
-                "infoTitle": "We recommend using this header",
-                "info": "The User-Agent header is added to help the server identify Postman as the HTTP requesting application or client.\n\nIt is recommended that this header be sent, but you can remove the header or enter a new one with a different value.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "User-Agent",
-                "value": "PostmanRuntime/7.56.3",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "accept",
-                "sortOrder": 8,
-                "infoTitle": "We recommend using this header",
-                "info": "The \"Accept: */*\" header is added to tell the server that Postman can understand and process all forms of response content types.\n\nIt is recommended that this header be sent, but you can remove the header or enter a new one with a different value.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Accept",
-                "value": "*/*",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "accept-encoding",
-                "sortOrder": 9,
-                "infoTitle": "We recommend using this header",
-                "info": "The Accept-Encoding header is added to indicate to the server that Postman HTTP client supports a defined list of content-encoding or compression algorithms as response.\n\nYou can remove the header or enter a new one with a different value. Doing that may not accurately render the response within the app.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Accept-Encoding",
-                "value": "gzip, deflate, br",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "name": "connection",
-                "sortOrder": 10,
-                "infoTitle": "We recommend using this header",
-                "info": "Postman added the Connection header to indicate the server to keep the underlying network connection open once the current response is received. This allows Postman to reuse the same connection for faster response times in subsequent requests to the same server.\n\nYou can remove this header or enter a new one with a different value, such as `Connection: Close` to control this behaviour.",
-                "allowedToToggle": true,
-                "disableEdit": true,
-                "key": "Connection",
-                "value": "keep-alive",
-                "system": true,
-                "type": "text"
-              },
-              {
-                "key": "Accept",
-                "value": "application/json; indent=4",
-                "type": "text",
-                "id": 0
-              }
-            ],
+            "header": [],
             "url": {
               "raw": "{{base_url}}/api/categorias/",
               "host": [
@@ -483,16 +300,6 @@
         {
           "name": "Categorias activas - 200",
           "event": [
-            {
-              "listen": "prerequest",
-              "script": {
-                "exec": [
-                  ""
-                ],
-                "type": "text/javascript",
-                "packages": {}
-              }
-            },
             {
               "listen": "test",
               "script": {
@@ -648,7 +455,7 @@
                   "});",
                   "",
                   "if (pm.response.code === 201) {",
-                  "    pm.collectionVariables.set(\"cliente_id\", pm.response.json().id);",
+                  "    pm.collectionVariables.set(\"categoria_id\", pm.response.json().id);",
                   "}"
                 ],
                 "type": "text/javascript",
@@ -661,7 +468,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"nombre\": \"Categoria inactiva\",\n    \"descripcion\": \"Esta es una categoria inactiva.\",\n    \"activa\": false\n}",
+              "raw": "{\"nombre\":\"Servicio Postman\",\"descripcion\":\"Prueba de servicio\",\"activa\":true}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -753,7 +560,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"folio\": \"OT-EXTRA-103\",\n    \"vehiculo\": 1,\n    \"categoria\": 2,\n    \"diagnostico\": \"Suspensión revisada y componentes ajustados correctamente.\",\n    \"costo_total\": \"65000.00\",\n    \"estado\": \"FINALIZADA\"\n}",
+              "raw": "{\"folio\":\"OT-POSTMAN-103\",\"vehiculo\":{{vehiculo_id}},\"categoria\":{{categoria_id}},\"costo_total\":\"65000.00\",\"estado\":\"INGRESADA\"}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -936,7 +743,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"rut\": \"16.234.567-2\",\n    \"nombre\": \"Camila Torres Actualizado\",\n    \"correo\": \"camila.torres@example.com\",\n    \"telefono\": \"+56987654321\"\n}",
+              "raw": "{\n    \"rut\": \"19.876.543-2\",\n    \"nombre\": \"Camila Torres Actualizado\",\n    \"correo\": \"prueba.rutasur@example.com\",\n    \"telefono\": \"+56987654321\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -952,6 +759,49 @@
                 "api",
                 "clientes",
                 "{{cliente_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Actualizar categoría - 200",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"descripcion\":\"Servicio actualizado\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/categorias/{{categoria_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "categorias",
+                "{{categoria_id}}",
                 ""
               ]
             }
@@ -979,7 +829,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"patente\": \"pqrs45\",\n    \"marca\": \"Suzuki Actualizado\",\n    \"modelo\": \"Swift\",\n    \"anio\": 2022,\n    \"propietario\": {{cliente_id}}\n}",
+              "raw": "{\n    \"patente\": \"RS9999\",\n    \"marca\": \"Suzuki Actualizado\",\n    \"modelo\": \"Swift\",\n    \"anio\": 2022,\n    \"propietario\": {{cliente_id}}\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1022,7 +872,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"folio\": \"OT-DEMO-002\",\n    \"vehiculo\": {{vehiculo_id}},\n    \"categoria\": {{categoria_id}},\n    \"diagnostico\": \"El vehículo presenta vibración al conducir. (Actualizado)\",\n    \"costo_total\": \"38000.00\",\n    \"estado\": \"INGRESADA\"\n}",
+              "raw": "{\n    \"folio\": \"OT-POSTMAN-104\",\n    \"vehiculo\": {{vehiculo_id}},\n    \"categoria\": {{categoria_id}},\n    \"diagnostico\": \"El vehículo presenta vibración al conducir. (Actualizado)\",\n    \"costo_total\": \"38000.00\",\n    \"estado\": \"INGRESADA\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1048,7 +898,7 @@
           "name": "Actualizar costo orden -200",
           "event": [
             {
-              "listen": "prerequest",
+              "listen": "test",
               "script": {
                 "exec": [
                   "pm.test(\"Estado 200\", function () {",
@@ -1119,7 +969,21 @@
               ]
             }
           },
-          "response": []
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ]
         },
         {
           "name": "RUT con espacios - 400",
@@ -1148,7 +1012,21 @@
               ]
             }
           },
-          "response": []
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ]
         },
         {
           "name": "Patente corta - 400",
@@ -1301,6 +1179,393 @@
             "body": {
               "mode": "raw",
               "raw": "{\n    \"folio\": \"OT-INVALIDA-003\",\n    \"vehiculo\": {{vehiculo_id}},\n    \"categoria\": {{categoria_inactiva_id}},\n    \"diagnostico\": \"El vehículo presenta vibración al conducir.\",\n    \"costo_total\": \"38000.00\",\n    \"estado\": \"INGRESADA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/ordenes/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "ordenes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Diagnóstico breve - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"estado\":\"FINALIZADA\",\"diagnostico\":\"Corto\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/ordenes/{{orden_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "ordenes",
+                "{{orden_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Año superior al máximo - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"anio\":2028}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vehiculos/{{vehiculo_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "vehiculos",
+                "{{vehiculo_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Estado desconocido - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"estado\":\"OTRO\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/ordenes/{{orden_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "ordenes",
+                "{{orden_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Patente con símbolos - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"patente\":\"ABC-12\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vehiculos/{{vehiculo_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "vehiculos",
+                "{{vehiculo_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Costo negativo - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"costo_total\":-1}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/ordenes/{{orden_id}}/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "ordenes",
+                "{{orden_id}}",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "rut duplicado - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test(\"Error en rut\", function () { pm.expect(pm.response.json()).to.have.property(\"rut\"); });"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"rut\": \"19.876.543-2\",\n    \"nombre\": \"Felipe Muñoz\",\n    \"correo\": \"felipe.munoz@example.com\",\n    \"telefono\": \"+56976543210\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/clientes/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "correo duplicado - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test(\"Error en correo\", function () { pm.expect(pm.response.json()).to.have.property(\"correo\"); });"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"rut\": \"12.345.670-K\",\n    \"nombre\": \"Felipe Muñoz\",\n    \"correo\": \"prueba.rutasur@example.com\",\n    \"telefono\": \"+56976543210\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/clientes/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "clientes",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "patente duplicado - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test(\"Error en patente\", function () { pm.expect(pm.response.json()).to.have.property(\"patente\"); });"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"patente\": \"RS9999\",\n    \"marca\": \"Chevrolet\",\n    \"modelo\": \"Onix\",\n    \"anio\": 2023,\n    \"propietario\": {{cliente_id}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vehiculos/",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "vehiculos",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "folio duplicado - 400",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Estado 400\", function () {",
+                  "    pm.response.to.have.status(400);",
+                  "});",
+                  "pm.test(\"Error en folio\", function () { pm.expect(pm.response.json()).to.have.property(\"folio\"); });"
+                ],
+                "type": "text/javascript",
+                "packages": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"folio\":\"OT-POSTMAN-104\",\"vehiculo\":{{vehiculo_id}},\"categoria\":{{categoria_id}},\"costo_total\":\"65000.00\",\"estado\":\"INGRESADA\"}",
               "options": {
                 "raw": {
                   "language": "json"

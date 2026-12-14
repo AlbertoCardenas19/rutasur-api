@@ -66,6 +66,9 @@ class CategoriaServicioSerializer(serializers.ModelSerializer):
     class Meta:
         model = CategoriaServicio
         fields = '__all__'
+        extra_kwargs = {
+            'nombre': {'error_messages': {'unique': 'Ya existe una categoría con este nombre.'}},
+        }
 
 
 class VehiculoSerializer(serializers.ModelSerializer):
@@ -126,6 +129,12 @@ class OrdenTrabajoSerializer(serializers.ModelSerializer):
         model = OrdenTrabajo
         fields = '__all__'
         read_only_fields = ['fecha_creacion']
+        extra_kwargs = {
+            'folio': {'error_messages': {'unique': 'Ya existe una orden con este folio.'}},
+            'estado': {'error_messages': {
+                'invalid_choice': 'Usa INGRESADA, EN_REPARACION o FINALIZADA.',
+            }},
+        }
 
     def validate_costo_total(self, value):
         if value <= 0:
@@ -140,7 +149,6 @@ class OrdenTrabajoSerializer(serializers.ModelSerializer):
         categoria = attrs.get('categoria')
         estado = attrs.get('estado')
         diagnostico = attrs.get('diagnostico')
-
 
         if self.instance:
             if categoria is None:
